@@ -4,7 +4,7 @@ homepage: https://github.com/BurntSushi/ripgrep
 license: Unlicense OR MIT
 
 version:
-  pkgver: 15.2.0
+  pkgver: 16.0.0
   pkgrel: 1
 
 arch: [amd64v3]
@@ -13,7 +13,7 @@ sources:
   - type: git
     url: https://github.com/BurntSushi/ripgrep.git
     tag: ${pkgver}
-    commit: e89fff89ac9af12e8d4ce9d5fd07beb408ca730f
+    commit: 669cb4c755db20b26c3af3d923c042ae224c7496
     dir: ripgrep
 
 build:
