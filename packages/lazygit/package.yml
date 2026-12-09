@@ -4,7 +4,7 @@ homepage: https://github.com/jesseduffield/lazygit
 license: MIT
 
 version:
-  pkgver: 0.66.3
+  pkgver: 0.67.0
   pkgrel: 1
 
 arch: [amd64v3]
@@ -13,7 +13,7 @@ sources:
   - type: git
     url: https://github.com/jesseduffield/lazygit.git
     tag: v${pkgver}
-    commit: e0fbfd50c36e1ef88c52297ca34750e640b4f5f4
+    commit: 22173ce7dd3b29cb1c78dee762666de5b243f0e2
     dir: lazygit
 
 build:
