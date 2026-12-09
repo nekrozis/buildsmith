@@ -4,7 +4,7 @@ homepage: https://github.com/dundee/gdu
 license: MIT
 
 version:
-  pkgver: 5.39.0
+  pkgver: 6.0.0
   pkgrel: 1
 
 arch: [amd64v3]
@@ -13,7 +13,7 @@ sources:
   - type: git
     url: https://github.com/dundee/gdu.git
     tag: v${pkgver}
-    commit: e09ee9a20d1d9351e90e84ec3f86ab7bbcddbeea
+    commit: 87c07e3a4c8d8180b5ad7dde85ffaa81f88a8228
     dir: gdu
 
 build:
@@ -33,6 +33,7 @@ build:
   # Version metadata and the embedded web UI are repository build mechanics.
   overrides:
     - "PGO uses the committed `default.pgo`; upstream's Windows release build runs `go build` without GOFLAGS, so the official `gdu_windows_amd64.exe` is not PGO."
+    - "`--self-update` is disabled in this package. Upstream enables it in its GitHub release binaries."
 
 stage:
   - from: ${out}
