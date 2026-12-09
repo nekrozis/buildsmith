@@ -4,7 +4,7 @@ homepage: https://wasmtime.dev/
 license: Apache-2.0 WITH LLVM-exception
 
 version:
-  pkgver: "51.0.0"
+  pkgver: "51.0.1"
   pkgrel: 1
 
 arch: [amd64v3]
@@ -13,7 +13,7 @@ sources:
   - type: git
     url: https://github.com/bytecodealliance/wasmtime.git
     tag: v${pkgver}
-    commit: 32656dc4873fcec5c8662aa937bd01acda3b2e85
+    commit: af889753ac9218cb98eb0ed3ffd5e26ee8650c3e
     dir: wasmtime
 
 build:
