@@ -53,11 +53,47 @@
       "depends": [],
       "distribution": "allowed",
       "homepage": "https://github.com/dundee/gdu",
-      "latest": "5.39.0-1",
+      "latest": "6.0.0-1",
       "license": "MIT",
       "notes": "Built with PGO from the profile committed in the source tree, with the web UI embedded. Version metadata is fixed at build time, so --version is byte-stable for a given recipe.",
       "provides": [],
       "releases": [
+        {
+          "arch": "amd64v3",
+          "full": "6.0.0-1",
+          "manifest_sha256": "1a6e4168408d97b23857377fc9534c4e9523fb704383f3c5ebefcdde3d7dc083",
+          "manifest_url": "https://github.com/nekrozis/buildsmith/releases/download/gdu/v6.0.0-1/gdu-6.0.0-1-amd64v3.manifest.json",
+          "pkgrel": 1,
+          "pkgver": "6.0.0",
+          "provenance": null,
+          "reproducibility": {
+            "ab": "same-image",
+            "ab_sha256": [
+              "7dd1fb3345a0062907d806351aad7a5cb08e5a64f7a4ae1384440f2e927d5246",
+              "7dd1fb3345a0062907d806351aad7a5cb08e5a64f7a4ae1384440f2e927d5246"
+            ],
+            "ab_verified": true,
+            "cross_env": false,
+            "level": "L2",
+            "verified_on": [
+              "windows-2025"
+            ]
+          },
+          "sha256": "7dd1fb3345a0062907d806351aad7a5cb08e5a64f7a4ae1384440f2e927d5246",
+          "size": 8076392,
+          "source_date_epoch": 1796677651,
+          "tag": "gdu/v6.0.0-1",
+          "toolchain": {
+            "go": "1.27.4",
+            "msvc": null,
+            "msvc_toolset": null,
+            "runner": "windows-2025",
+            "runner_image": "20261129.326.1",
+            "rust": null,
+            "zig": null
+          },
+          "url": "https://github.com/nekrozis/buildsmith/releases/download/gdu/v6.0.0-1/gdu-6.0.0-1-amd64v3.zip"
+        },
         {
           "arch": "amd64v3",
           "full": "5.39.0-1",
@@ -197,11 +233,47 @@
       "depends": [],
       "distribution": "allowed",
       "homepage": "https://github.com/jesseduffield/lazygit",
-      "latest": "0.66.3-1",
+      "latest": "0.67.0-1",
       "license": "MIT",
       "notes": null,
       "provides": [],
       "releases": [
+        {
+          "arch": "amd64v3",
+          "full": "0.67.0-1",
+          "manifest_sha256": "b085aa6cc15e34781050bc20e9b1cf4213100041d9c1e0a9987ec0e22d4d8e2f",
+          "manifest_url": "https://github.com/nekrozis/buildsmith/releases/download/lazygit/v0.67.0-1/lazygit-0.67.0-1-amd64v3.manifest.json",
+          "pkgrel": 1,
+          "pkgver": "0.67.0",
+          "provenance": null,
+          "reproducibility": {
+            "ab": "same-image",
+            "ab_sha256": [
+              "b621a11267ef3ee4eb586d433711959ff30be801296919c0f14f163dbf7f8548",
+              "b621a11267ef3ee4eb586d433711959ff30be801296919c0f14f163dbf7f8548"
+            ],
+            "ab_verified": true,
+            "cross_env": true,
+            "level": "L3",
+            "verified_on": [
+              "windows-2025"
+            ]
+          },
+          "sha256": "b621a11267ef3ee4eb586d433711959ff30be801296919c0f14f163dbf7f8548",
+          "size": 7793988,
+          "source_date_epoch": 1796214957,
+          "tag": "lazygit/v0.67.0-1",
+          "toolchain": {
+            "go": "1.27.4",
+            "msvc": null,
+            "msvc_toolset": null,
+            "runner": "windows-2025",
+            "runner_image": "20261129.326.1",
+            "rust": null,
+            "zig": null
+          },
+          "url": "https://github.com/nekrozis/buildsmith/releases/download/lazygit/v0.67.0-1/lazygit-0.67.0-1-amd64v3.zip"
+        },
         {
           "arch": "amd64v3",
           "full": "0.66.3-1",
@@ -481,11 +553,47 @@
       "depends": [],
       "distribution": "allowed",
       "homepage": "https://github.com/BurntSushi/ripgrep",
-      "latest": "15.2.0-1",
+      "latest": "16.0.0-1",
       "license": "Unlicense OR MIT",
       "notes": "Built with PCRE2 support, so -P/--pcre2 and --auto-hybrid-regex work. PCRE2 is linked statically, like the rest of the C runtime.",
       "provides": [],
       "releases": [
+        {
+          "arch": "amd64v3",
+          "full": "16.0.0-1",
+          "manifest_sha256": "f13abcb183b6b3e8143f957ac3dc4b9221209c3972f528b8a4baf421f37e4b1a",
+          "manifest_url": "https://github.com/nekrozis/buildsmith/releases/download/ripgrep/v16.0.0-1/ripgrep-16.0.0-1-amd64v3.manifest.json",
+          "pkgrel": 1,
+          "pkgver": "16.0.0",
+          "provenance": null,
+          "reproducibility": {
+            "ab": "same-image",
+            "ab_sha256": [
+              "5263a92442d0071a5f70e829e8c6bf91e4ecec9654fbb74320fa7bc6656d39bd",
+              "5263a92442d0071a5f70e829e8c6bf91e4ecec9654fbb74320fa7bc6656d39bd"
+            ],
+            "ab_verified": true,
+            "cross_env": false,
+            "level": "L2",
+            "verified_on": [
+              "windows-2025"
+            ]
+          },
+          "sha256": "5263a92442d0071a5f70e829e8c6bf91e4ecec9654fbb74320fa7bc6656d39bd",
+          "size": 1963196,
+          "source_date_epoch": 1795387904,
+          "tag": "ripgrep/v16.0.0-1",
+          "toolchain": {
+            "go": null,
+            "msvc": "18",
+            "msvc_toolset": "14.52.37025",
+            "runner": "windows-2025",
+            "runner_image": "20261129.326.1",
+            "rust": "1.100.0",
+            "zig": null
+          },
+          "url": "https://github.com/nekrozis/buildsmith/releases/download/ripgrep/v16.0.0-1/ripgrep-16.0.0-1-amd64v3.zip"
+        },
         {
           "arch": "amd64v3",
           "full": "15.2.0-1",
@@ -572,11 +680,47 @@
       "depends": [],
       "distribution": "allowed",
       "homepage": "https://wasmtime.dev/",
-      "latest": "51.0.0-1",
+      "latest": "51.0.1-1",
       "license": "Apache-2.0 WITH LLVM-exception",
       "notes": "Builds the wasmtime CLI with all-arch, component-model and run. The profile is lto=fat with codegen-units=1, the same shape as upstream's own fastest-runtime profile and Homebrew's build; upstream's Windows release keeps the default release profile (no LTO, 16 codegen units) because CI time is its bottleneck. gdbstub is not enabled, matching the distribution packages (Arch, Homebrew, Alpine, Nixpkgs all build default features), so wasmtime run -g is unavailable. Static CRT, panic=abort and strip=debuginfo match the upstream release build. The default features pull four C libraries — ring, zstd, capstone and ittapi — which are compiled with MSVC here; ring links the COFF objects it ships pregenerated instead of assembling them, so no nasm or perl is involved.",
       "provides": [],
       "releases": [
+        {
+          "arch": "amd64v3",
+          "full": "51.0.1-1",
+          "manifest_sha256": "e07941aa3cf959f7c841e341fe5931fa1083d4a28384d368918e646f7851a234",
+          "manifest_url": "https://github.com/nekrozis/buildsmith/releases/download/wasmtime/v51.0.1-1/wasmtime-51.0.1-1-amd64v3.manifest.json",
+          "pkgrel": 1,
+          "pkgver": "51.0.1",
+          "provenance": null,
+          "reproducibility": {
+            "ab": "same-image",
+            "ab_sha256": [
+              "96458e8fad9075668af584d20e420194721497db6da30a7d2db2631b28a6e0f7",
+              "96458e8fad9075668af584d20e420194721497db6da30a7d2db2631b28a6e0f7"
+            ],
+            "ab_verified": true,
+            "cross_env": false,
+            "level": "L2",
+            "verified_on": [
+              "windows-2025"
+            ]
+          },
+          "sha256": "96458e8fad9075668af584d20e420194721497db6da30a7d2db2631b28a6e0f7",
+          "size": 13497221,
+          "source_date_epoch": 1796415739,
+          "tag": "wasmtime/v51.0.1-1",
+          "toolchain": {
+            "go": null,
+            "msvc": "18",
+            "msvc_toolset": "14.52.37025",
+            "runner": "windows-2025",
+            "runner_image": "20261129.326.1",
+            "rust": "1.100.0",
+            "zig": null
+          },
+          "url": "https://github.com/nekrozis/buildsmith/releases/download/wasmtime/v51.0.1-1/wasmtime-51.0.1-1-amd64v3.zip"
+        },
         {
           "arch": "amd64v3",
           "full": "51.0.0-1",
